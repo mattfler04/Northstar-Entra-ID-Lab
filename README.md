@@ -19,6 +19,10 @@ Click each section below to view screenshots documenting the work completed in t
 
 This project involved building a simulated Microsoft Entra ID environment for Northstar Technologies. The lab focused on performing common IT administration tasks, including creating employee accounts, configuring authentication, managing user permissions, assigning licenses, and controlling internal and external access.
 
+## Lab Environment
+
+![Microsoft Entra Admin Center](./01-Tenant-Setup/01-Entra-Admin-Center.png)
+
 ## Tasks Completed
 
 ### 1. Tenant Setup and User Management
