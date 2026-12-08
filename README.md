@@ -3,6 +3,10 @@
 ## Project Overview
 Hands-on Microsoft Entra ID lab simulating identity and access management for a fictional organization, Northstar Technologies.
 
+## Project Overview
+
+The purpose of this project was to practice common IT administration tasks involving employee accounts, authentication, permissions, licensing, and external access.
+
 ## Evidence & Screenshots
 
 Screenshots documenting each stage of the lab:
@@ -14,10 +18,6 @@ Screenshots documenting each stage of the lab:
 5. [Roles and Permissions](05-Roles-and-Permissions/)
 6. [Security Groups](06-Security-Groups/)
 7. [Bulk User Provisioning](07-Bulk-User-Provisioning/)
-
-## Project Overview
-
-The purpose of this project was to practice common IT administration tasks involving employee accounts, authentication, permissions, licensing, and external access.
 
 ## Tasks Completed
 
