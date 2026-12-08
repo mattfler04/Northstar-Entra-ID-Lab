@@ -1,10 +1,21 @@
-# Northstar-Entra-ID-Lab
-Hands-on Microsoft Entra ID administration lab covering user provisioning, MFA, licensing, RBAC, guest access, and bulk imports.
-
 # Microsoft Entra ID Administration Lab
 
 ## Project Overview
 Hands-on Microsoft Entra ID lab simulating identity and access management for a fictional organization, Northstar Technologies.
+
+## Evidence & Screenshots
+
+Screenshots documenting each stage of the lab:
+
+1. [Tenant Setup](01-Tenant-Setup/)
+2. [User Creation and MFA](02-User-Creation-MFA/)
+3. [License Management](03-License-Management/)
+4. [Guest Access](04-Guest-Access/)
+5. [Roles and Permissions](05-Roles-and-Permissions/)
+6. [Security Groups](06-Security-Groups/)
+7. [Bulk User Provisioning](07-Bulk-User-Provisioning/)
+
+## Project Overview
 
 The purpose of this project was to practice common IT administration tasks involving employee accounts, authentication, permissions, licensing, and external access.
 
